@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Editor / local tooling
+.claude/
+.vscode/
+
+# Secrets — never commit API keys
+*.env
+.env
+
+# Local audio backups (the shipped clips live in assets/audio/<lang>/)
+assets/audio/*_backup/
+
+# say-engine temp files (AIFF intermediate, converted to MP3 then normally deleted)
+*.aiff
